@@ -1,6 +1,7 @@
 # _Welcome to TeamHackLG ROM's Central!_
 
 ![Maybe next logo?](https://s31.postimg.org/kg4mnj263/output_ja_IQMw.gif)
+Thanks @InsideMuz for the banner
 
 ---
 
