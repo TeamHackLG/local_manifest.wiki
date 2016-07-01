@@ -9,7 +9,7 @@ Announced On 2013, February
 
 Shipped with Android OS, v4.1.2 (Jelly Bean)
 
-Chipset: Qualcomm MSM7227A Snapdragon S1
+Chipset: Qualcomm MSM7225A-AB Snapdragon S1
 
 CPU: 1.0 GHz Cortex-A5
 
