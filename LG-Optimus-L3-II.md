@@ -1,0 +1,41 @@
+# _LG Optimus L3 II_
+
+![](http://2.bp.blogspot.com/-_lTLULeZr8g/UZzFb6O4eeI/AAAAAAAAgG8/4_eCPpOwPYs/s1600/lg-optimus-l3-2.jpg)
+
+---
+
+# _Device Specs_
+Announced On 2013, February
+
+Shipped with Android OS, v4.1.2 (Jelly Bean)
+
+Chipset: Qualcomm MSM7225A Snapdragon S1
+
+CPU: 1.0 GHz Cortex-A5
+
+GPU: Adreno 200
+
+Primary Camera: 3.15 MP
+
+Sensors: Accelerometer, proximity, compass
+
+---
+
+# _Current ROM in progress_
+CyanogenMod 12.1 (cm-12.1)
+
+---
+
+# _Bugs with THLG Sources_
+_CyanogenMod 11.0_
+- None
+
+_CyanogenMod 12.1_
+- RIL
+- Video Recording
+
+---
+
+# _Available ROMs with THLG Sources_
+
+By Caio99BR: [Hosted on AndroidFileHost](https://www.androidfilehost.com/?w=files&flid=74914)
