@@ -22,7 +22,7 @@ Sensors: Accelerometer, proximity, compass
 ---
 
 # _Current ROM in progress_
-CyanogenMod 12.1 (cm-12.1)
+CyanogenMod 13.0 (cm-13.0)
 
 ---
 
@@ -32,6 +32,10 @@ _CyanogenMod 11.0_
 
 _CyanogenMod 12.1_
 - RIL
+- ART (bootloop)
+
+_CyanogenMod 13.0_
+-
 
 ---
 
