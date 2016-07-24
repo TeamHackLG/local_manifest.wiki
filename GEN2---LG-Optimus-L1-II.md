@@ -22,7 +22,7 @@ Sensors: Accelerometer, proximity
 ---
 
 # _Current ROM in progress_
-CyanogenMod 13.0 (cm-12.0)
+CyanogenMod 13.0 (cm-13.0)
 
 ---
 
