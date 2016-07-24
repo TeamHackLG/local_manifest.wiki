@@ -34,9 +34,6 @@ _CyanogenMod 12.1_
 - RIL
 - ART (bootloop)
 
-_CyanogenMod 13.0_
--
-
 ---
 
 # _Available ROMs with THLG Sources_
